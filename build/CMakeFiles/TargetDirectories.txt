@@ -1,0 +1,3 @@
+/Users/warisareshi/Developer/metalgpt/build/CMakeFiles/metalgpt.dir
+/Users/warisareshi/Developer/metalgpt/build/CMakeFiles/edit_cache.dir
+/Users/warisareshi/Developer/metalgpt/build/CMakeFiles/rebuild_cache.dir
